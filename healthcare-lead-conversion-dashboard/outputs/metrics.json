@@ -1,0 +1,44 @@
+{
+  "total_leads": 6105,
+  "total_converted": 616,
+  "overall_conversion_rate": 0.1009009009009009,
+  "total_revenue_inr": 13363100,
+  "baseline_conversion_rate": 0.08336112037345782,
+  "optimised_conversion_rate": 0.11783644558918223,
+  "relative_uplift": 0.41356600128782994,
+  "absolute_uplift_pp": 3.447532521572441,
+  "z_stat": 4.470984795223099,
+  "p_value": 7.786023443756562e-06,
+  "baseline_median_response_min": 228.0,
+  "optimised_median_response_min": 24.0,
+  "baseline_stage_rates": {
+    "contact": 0.7252417472490831,
+    "booking": 0.32045977011494253,
+    "show": 0.6054519368723099,
+    "close": 0.5924170616113744
+  },
+  "optimised_stage_rates": {
+    "contact": 0.868319381841597,
+    "booking": 0.35409714497589917,
+    "show": 0.7308900523560209,
+    "close": 0.5243553008595988
+  },
+  "avg_revenue_per_conversion_inr": 21693.344155844155,
+  "incremental_conversions_6m_est": 103.39150032195751,
+  "incremental_revenue_6m_est_inr": 2242907.399273296,
+  "total_marketing_spend_inr": 1006300,
+  "blended_cost_per_lead_inr": 164.83210483210482,
+  "blended_cost_per_conversion_inr": 1633.6038961038962,
+  "what_if": {
+    "if_contact_rate_hits_90pct": 0.1221357063403782,
+    "if_show_rate_hits_80pct": 0.12897857368214216,
+    "current_optimised_rate": 0.11783644558918223
+  },
+  "decomposition": {
+    "mix_effect_pp": 0.7523072862041041,
+    "process_effect_pp": 2.695225235368337,
+    "total_effect_pp": 3.447532521572441,
+    "process_share_of_uplift": 0.7817838464186635,
+    "process_only_relative_uplift": 0.2965559949885319
+  }
+}

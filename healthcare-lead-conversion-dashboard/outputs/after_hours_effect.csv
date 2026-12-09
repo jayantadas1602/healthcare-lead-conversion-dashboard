@@ -1,0 +1,5 @@
+phase,after_hours,leads,median_response,contact_rate,conv
+Baseline (Jan-Jun),After hours,782,441.0,0.6790281329923273,0.07544757033248081
+Baseline (Jan-Jun),Business hours,2217,186.0,0.7415426251691475,0.08615245827695084
+Optimised (Jul-Dec),After hours,858,39.0,0.8566433566433567,0.12237762237762238
+Optimised (Jul-Dec),Business hours,2248,20.0,0.8727758007117438,0.11610320284697509

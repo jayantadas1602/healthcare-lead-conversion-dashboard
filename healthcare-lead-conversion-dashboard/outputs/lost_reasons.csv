@@ -1,0 +1,21 @@
+phase,lost_reason,n,share
+Baseline (Jan-Jun),Chose competitor,450,0.1636958894143325
+Baseline (Jan-Jun),Distance / location,351,0.12768279374317934
+Baseline (Jan-Jun),Just enquiring,360,0.13095671153146599
+Baseline (Jan-Jun),Needs second opinion,30,0.010913059294288832
+Baseline (Jan-Jun),No-show,148,0.05383775918515824
+Baseline (Jan-Jun),Price concern,411,0.149508912331757
+Baseline (Jan-Jun),"Rescheduled, never returned",127,0.046198617679156055
+Baseline (Jan-Jun),Treatment not required,48,0.01746089487086213
+Baseline (Jan-Jun),Unreachable / No answer,407,0.14805383775918515
+Baseline (Jan-Jun),Wrong number / Invalid,417,0.15169152419061477
+Optimised (Jul-Dec),Chose competitor,493,0.17992700729927008
+Optimised (Jul-Dec),Distance / location,445,0.1624087591240876
+Optimised (Jul-Dec),Just enquiring,428,0.1562043795620438
+Optimised (Jul-Dec),Needs second opinion,83,0.030291970802919708
+Optimised (Jul-Dec),No-show,136,0.049635036496350364
+Optimised (Jul-Dec),Price concern,533,0.19452554744525546
+Optimised (Jul-Dec),"Rescheduled, never returned",121,0.04416058394160584
+Optimised (Jul-Dec),Treatment not required,92,0.033576642335766425
+Optimised (Jul-Dec),Unreachable / No answer,199,0.07262773722627737
+Optimised (Jul-Dec),Wrong number / Invalid,210,0.07664233576642336

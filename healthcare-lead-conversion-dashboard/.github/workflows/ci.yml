@@ -1,0 +1,21 @@
+name: data-quality
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Generate dataset
+        run: python data/generate_data.py
+      - name: Data-quality tests
+        run: pytest -q tests
+      - name: Run analysis
+        run: python analysis/funnel_analysis.py > /dev/null

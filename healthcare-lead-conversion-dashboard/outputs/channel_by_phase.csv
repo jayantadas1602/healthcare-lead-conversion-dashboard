@@ -1,0 +1,15 @@
+channel,phase,leads,converted,conv
+Facebook/Instagram,Baseline (Jan-Jun),729,23,0.03155006858710562
+Facebook/Instagram,Optimised (Jul-Dec),530,21,0.03962264150943396
+Google Ads,Baseline (Jan-Jun),788,79,0.10025380710659898
+Google Ads,Optimised (Jul-Dec),708,92,0.12994350282485875
+Practo/Justdial,Baseline (Jan-Jun),494,28,0.05668016194331984
+Practo/Justdial,Optimised (Jul-Dec),455,39,0.08571428571428572
+Referral,Baseline (Jan-Jun),234,32,0.13675213675213677
+Referral,Optimised (Jul-Dec),336,84,0.25
+Walk-in Enquiry,Baseline (Jan-Jun),112,16,0.14285714285714285
+Walk-in Enquiry,Optimised (Jul-Dec),93,7,0.07526881720430108
+Website Organic,Baseline (Jan-Jun),398,46,0.11557788944723618
+Website Organic,Optimised (Jul-Dec),522,68,0.13026819923371646
+WhatsApp Click-to-Chat,Baseline (Jan-Jun),244,26,0.10655737704918032
+WhatsApp Click-to-Chat,Optimised (Jul-Dec),462,55,0.11904761904761904
